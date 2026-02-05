@@ -7,7 +7,7 @@ package usa.gradingsystem;
 
 /**
  *
- * @author anita
+ * @author Peter Muwonge
  */
 // As a modifying program for 5 student's scores,processes grades,counting each grade per student
 

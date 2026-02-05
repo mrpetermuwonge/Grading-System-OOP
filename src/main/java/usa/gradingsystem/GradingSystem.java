@@ -7,7 +7,7 @@
 
 /**
  *
- * @author anita
+ * @author peter muwonge
  */
     // prompting a user to enter 0-100 scores,determing grade and & remarks using if else statement
    
